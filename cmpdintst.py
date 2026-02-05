@@ -24,7 +24,7 @@ while t <= 0:
 
 
 while n <= 0:
-    n = int(input("How many years is the interest compounded per a year?: "))
+    n = int(input("How many times is the interest compounded per a year?: "))
     if n <= 0:
         print("The interest cannot be compounded negative times.")
 
